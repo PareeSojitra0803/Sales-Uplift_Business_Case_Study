@@ -1,0 +1,27 @@
+📊 Key Business Insights
+
+Overall Business Performance :
+The business generated a total sales of $908.98M from 12,000 transactions, with an average order value of $75.75K, indicating strong revenue generation and high-value transactions.
+
+Sales Channel Contribution :
+Online sales contribute 60.53% of total sales, outperforming offline sales (39.47%). This shows a clear customer preference for online purchasing, suggesting further investment in digital channels.
+
+Product Performance :
+Sales are highly concentrated among a few products. Laptop, Mobile, Router, Tablet, and Printer are the top 5 revenue-generating products, each contributing around $92M–$94M, highlighting key products to prioritize for inventory and promotions.
+
+Category-wise Sales Trend :
+The Computing category leads total sales, followed by Electronics, while Accessories contribute the least. This indicates higher customer demand for core computing products compared to add-ons.
+
+Regional Sales Distribution :
+Sales across West, South, East, and North regions are relatively balanced, with no single region dominating. This suggests stable regional performance but also indicates scope for targeted regional growth strategies.
+
+Customer Base Analysis :
+The business serves 3,775 unique customers, showing that revenue is driven by a moderate-sized customer base with relatively high spending per customer.
+
+Time-Based Sales Behavior :
+The sales trend over the year shows noticeable fluctuations, indicating seasonality and demand variation. This insight can help management plan promotions, inventory, and marketing campaigns during peak periods.
+
+
+✅ Summary
+
+The dashboard highlights strong overall sales performance, dominance of online channels, reliance on top-performing products, and stable regional contributions, enabling data-driven decisions for future sales uplift strategies.
