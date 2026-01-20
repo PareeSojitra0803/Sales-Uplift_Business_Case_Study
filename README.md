@@ -127,8 +127,7 @@ The insights from SQL analysis were visualized using **Power BI** in a single-pa
 
 Detailed insights derived from the analysis are documented in:
 
-📄 **[Insights File](Insights.txt)
-**
+📄 **[Insights File](Insights.txt)**
 
 These insights interpret the data from a business perspective, highlighting:
 - Revenue concentration among top products
