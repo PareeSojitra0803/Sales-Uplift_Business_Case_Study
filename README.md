@@ -115,15 +115,11 @@ The insights from SQL analysis were visualized using **Power BI** in a single-pa
 
 | File | Description | Path |
 |----|------------|------|
-| Dataset | Retail transaction data | [Retail Dataset](Dataset/RetailTransactions.csv)
- |
-| SQL Script | All required SQL queries | [SQL Queries](RetailAnalysis.sql)
- |
-| Power BI Dashboard | Interactive dashboard file | [Power BI Dashboard](Dashboard.pbix)
- |
+| Dataset | Retail transaction data | [Retail Dataset](Dataset/RetailTransactions.csv)|
+| SQL Script | All required SQL queries | [SQL Queries](RetailAnalysis.sql) |
+| Power BI Dashboard | Interactive dashboard file | [Power BI Dashboard](Dashboard.pbix) |
 | Dashboard Image | Dashboard screenshot | [Dashboard Image](Dashboard.png) |
-| Insights | Key business insights | [Insights File](Insights.txt)
-` |
+| Insights | Key business insights | [Insights File](Insights.txt) |
 
 ---
 
